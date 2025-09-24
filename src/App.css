@@ -1,0 +1,23 @@
+/* Application styles - optimisé pour Tailwind CSS */
+.App {
+  min-height: 100vh;
+  font-family: 'Inter', 'Segoe UI', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Amélioration des performances d'animation */
+* {
+  box-sizing: border-box;
+}
+
+/* Scroll fluide */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optimisation pour les écrans haute densité */
+@media (min-resolution: 2dppx) {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
